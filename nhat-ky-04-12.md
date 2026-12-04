@@ -10,3 +10,7 @@
 - Bài học: cắt tiếng lạ sau câu cuối (c08 cước có "Qu ba"); ASR đọc "giỏ" thành "dọ" ở c08 cước, nên nghe lại nếu có thể.
 - Máy câu S1 Seaweir (ID 1734010760178534343): 8 clip Rio, video 32 s, hẹn 21:00, giỏ 319K, AI bật. Chữ "S1" nhỏ trên spool từ logo ảnh gốc.
 - Bài học: create_file Drive cần disableConversionToGoogleType; lệnh gõ vào Rio phải chụp màn hình trước.
+
+## 05/12 (rạng sáng)
+- Deukio FS (8 clip Rio, 30 s, giỏ "Máy câu Deukio FS kim loại", ID 1734704550253135304, giá giỏ 90K, nhãn AI): ĐÃ HẸN 06:00 05/12. Rio dừng chờ lệnh từ tối 04/12 (chip "Chạy tiếp" không tự gửi, phải gõ lệnh).
+- Còn chờ Rio: RTBLUE A9, titan VX, PE X24, FAE cước camo (thư mục Drive 12–15). Anh dặn thêm 10 sản phẩm nữa (chưa chọn).
