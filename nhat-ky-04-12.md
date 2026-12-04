@@ -8,3 +8,5 @@
 - Combo rô phi MRT + NTN (ID 1730854392307353866): 8 clip Rio, video 36 s, hẹn 20:00, giỏ 59K, AI bật.
 - Cước 3D tàng hình 220m (ID 1733938489286428104): 8 clip Rio, video 33 s, hẹn 20:30, giỏ 9K, AI bật. Có thể trùng P28.
 - Bài học: cắt tiếng lạ sau câu cuối (c08 cước có "Qu ba"); ASR đọc "giỏ" thành "dọ" ở c08 cước, nên nghe lại nếu có thể.
+- Máy câu S1 Seaweir (ID 1734010760178534343): 8 clip Rio, video 32 s, hẹn 21:00, giỏ 319K, AI bật. Chữ "S1" nhỏ trên spool từ logo ảnh gốc.
+- Bài học: create_file Drive cần disableConversionToGoogleType; lệnh gõ vào Rio phải chụp màn hình trước.

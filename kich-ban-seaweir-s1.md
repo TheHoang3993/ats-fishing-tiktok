@@ -5,6 +5,6 @@ Dữ kiện từ tiêu đề shop: S1 Seaweir máy câu cá, size 500-5000, cố
 3. Theo mô tả của shop, máy có nhiều size, từ năm trăm đến năm nghìn.
 4. Cối bánh răng bằng kim loại, theo mô tả là bền bỉ.
 5. Thân máy có lớp sơn tĩnh điện UV và mạ điện.
-6. Em quay tay quay cho anh em xem, máy chạy gọn.
+6. Em xoay tay quay cho anh em xem.
 7. Máy được miễn phí vận chuyển.
 8. Anh em nhấp vào giỏ hàng để tham khảo và mua hàng nhé.
