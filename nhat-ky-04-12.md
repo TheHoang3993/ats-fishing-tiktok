@@ -14,3 +14,9 @@
 ## 05/12 (rạng sáng)
 - Deukio FS (8 clip Rio, 30 s, giỏ "Máy câu Deukio FS kim loại", ID 1734704550253135304, giá giỏ 90K, nhãn AI): ĐÃ HẸN 06:00 05/12. Rio dừng chờ lệnh từ tối 04/12 (chip "Chạy tiếp" không tự gửi, phải gõ lệnh).
 - Còn chờ Rio: RTBLUE A9, titan VX, PE X24, FAE cước camo (thư mục Drive 12–15). Anh dặn thêm 10 sản phẩm nữa (chưa chọn).
+
+## 05/12 sáng (bổ sung)
+- Đã hẹn trong Studio và đã đăng: Deukio FS 06:00, RTBLUE A9 06:30, titan VX 07:00, PE X24 07:30 (giá giỏ hàng khớp trang shop).
+- FAE cước camo (ID 1738413895688947349) hẹn 08:30 ngày 05/12, giỏ hàng 17.900₫ khớp, nhãn AI bật. Trùng sản phẩm với cước 3D và P28.
+- Ghi chú: PE X24 clip 01–02 ASR nghe "P20/PEI X20" (chưa nghe lại được). Rio chỉ làm tối đa 6 clip mỗi lượt, phải gõ "Chạy tiếp ngay: …" mới chạy tiếp.
+- Lô 10 sản phẩm mới: xem kich-ban-nhom-10-video-b2.md. Chưa làm clip vì thiếu ảnh sản phẩm (CAPTCHA trang shop). Giá Studio khác giá trang shop ở cả 10 sản phẩm.
