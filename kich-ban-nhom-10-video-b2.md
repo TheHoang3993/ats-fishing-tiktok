@@ -88,3 +88,14 @@ Lưu ý giá: giá trong Studio/Showcase khác giá trên trang shop ở tất c
 
 ## Trạng thái
 - Chưa giao Rio: thiếu ảnh sản phẩm. Trang shop hiện CAPTCHA ("Security Check") trong trình duyệt tích hợp nên em không lấy ảnh được và không giải CAPTCHA. Cần anh thả ảnh sản phẩm vào thư mục Drive từng sản phẩm hoặc cho em ảnh.
+
+## Đổi lời 05/12 (anh yêu cầu)
+Clip01 bỏ câu "Em là Hải Yến, đại diện ATS Fishing…", thay bằng câu hook. Clip02–08 giữ nguyên.
+- L1 HE7000: Máy câu thân carbon, nặng khoảng ba trăm hai mươi gam, anh em đã thấy chưa?
+- L2 Hương liệu trắm chép: Anh em câu trắm cỏ, chép trôi, đã thử hương liệu này chưa?
+- L3 Cám nền: Anh em câu rô phi, chép, trắm, xem gói cám nền này nhé.
+- L4 Sơn tăm phao: Tăm phao khó nhìn thì anh em xem lọ sơn này nhé.
+- L5 Hương liệu rô: Anh em câu rô phi, đã thử hương liệu rô này chưa?
+- L6 Tơ nhện SK: Mồi vê khó kết dính, anh em xem hộp này nhé.
+- L7 Dây dù PE: Giật sốc mạnh mà muốn giảm tải cho dây trục chính, anh em xem cái này.
+- L9 Mồi nền 5 gói: Mồi nền làm từ tám thành phần, anh em đã thấy chưa?
