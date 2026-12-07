@@ -3,3 +3,5 @@ __pycache__/
 *.mp4
 .env
 .hy/
+ar15/
+pc/
