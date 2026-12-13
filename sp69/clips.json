@@ -1,0 +1,53 @@
+{
+"dir": "clips",
+"clips": [
+{
+"f": "c01.mp4",
+"cap": "Máy câu mini nhỏ gọn",
+"ss": 0.6,
+"end": 5.7
+},
+{
+"f": "c02.mp4",
+"cap": "WuTu Fishing DLC · size 500/1000",
+"ss": 0.6,
+"end": 6.8
+},
+{
+"f": "c03.mp4",
+"cap": "Nặng khoảng 145 g",
+"ss": 0.5,
+"end": 4.98
+},
+{
+"f": "c04.mp4",
+"cap": "4+1 bạc đạn · tỷ số 5.2:1",
+"ss": 0.7,
+"end": 5.88
+},
+{
+"f": "c05.mp4",
+"cap": "Cối, bánh răng, tay quay kim loại",
+"ss": 0.7,
+"end": 6.87
+},
+{
+"f": "c06.mp4",
+"cap": "Hợp lure suối, mương · nước ngọt",
+"ss": 0.0,
+"end": 5.42
+},
+{
+"f": "c07.mp4",
+"cap": "Phanh tối đa 4 kg · freeship",
+"ss": 0.7,
+"end": 5.38
+},
+{
+"f": "c08.mp4",
+"cap": "Nhấp giỏ hàng để mua nhé",
+"ss": 0.75,
+"end": 3.9
+}
+]
+}
