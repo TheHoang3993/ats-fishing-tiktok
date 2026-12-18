@@ -3,3 +3,11 @@ __pycache__/
 *.mp4
 .env
 .hy/
+pc/
+*.bin
+*.wav
+*.b64
+tile_*.png
+fin_tile.png
+f2.png
+cap*.png
