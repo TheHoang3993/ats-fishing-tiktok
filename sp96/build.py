@@ -11,7 +11,7 @@ def cap(t,i):
         sz-=2
     x=(W-w)/2;y=1500
     d.rounded_rectangle((x-30,y-18,x+w+30,y+sz+30),20,fill=(0,0,0,150))
-    d.text((x,y),t,font=f,fill=(255,255,255,255));im.save(f'cap{i}.png')
+    d.text((x,y),t,font=f,fill=(255,255,255,255));im.alpha_composite(Image.open('../assets/logo_plate.png').convert('RGBA').resize((130,130)),(835,1675));im.save(f'cap{i}.png')
 ins=[];fc=[]
 for i,(f,s,e,t) in enumerate(clips):
     cap(t,i);ins+=['-ss',str(s),'-t',str(e-s),'-i',f]
