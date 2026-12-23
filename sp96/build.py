@@ -20,7 +20,7 @@ for i in range(len(clips)):
 for i in range(len(clips)):ins+=['-i',f'cap{i}.png']
 n=len(clips)
 for i in range(n):
-    fc.append(f'[{i}:v]scale={W}:{H}:flags=lanczos,eq=contrast=1.06:saturation=1.12,setsar=1[v{i}];[v{i}][{n+i}:v]overlay=0:0:format=auto[o{i}]')
+    fc.append(f'[{i}:v]scale={W}:{H}:flags=lanczos,delogo=x=835:y=1675:w=130:h=130,eq=contrast=1.06:saturation=1.12,setsar=1[v{i}];[v{i}][{n+i}:v]overlay=0:0:format=auto[o{i}]')
     fc.append(f'[{i}:a]afade=t=in:d=0.05,afade=t=out:st={clips[i][2]-clips[i][1]-0.15}:d=0.15[a{i}]')
 fc.append(''.join(f'[o{i}][a{i}]' for i in range(n))+f'concat=n={n}:v=1:a=1[v][a]')
 fc.append('[v]setpts=PTS/1.12[vo];[a]atempo=1.12[ao]')
