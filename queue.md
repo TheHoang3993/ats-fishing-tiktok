@@ -45,3 +45,4 @@
 - sp114 Megabarra: showcase status "Khong kha dung", stock 0 -> CANNOT link/post. Video kept (sha 43a94a71b892a936), post only if restocked.
 - LESSON: before producing a video, check picker row status = "Dang hoat dong" and stock > 0.
 - Active & ready: #20 TW Fising 1730143269288380725 (stock 1211) -> next slot 28/12 19:00
+- sp115 TW Fising reel (1730143269288380725) video READY sha 22c5a76cb8866a27, showcase 483.798d (page 559.776d -> omit price), slot 28/12 19:00
