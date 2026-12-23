@@ -29,7 +29,7 @@
 - #12 Lưỡi mồi mềm thép trắng 1ly8 1731172421010557540 (90.000đ) -> 27/12 14:00 -- DONE sp109 scheduled 27/12 14:00
 - (skip) Mồi Câu Phi Việt PLUS 1736241038903969675 (5.000đ) - cheap/sample
 - More pages (2..103) available for "mồi"; also try "dây", "cần", "lưỡi", "phao", "máy câu".
-- #13 OBSEQUIO X4 dây câu bện 4 sợi 1737842273853408449 (35.997đ) -> 27/12 19:00
+- #13 OBSEQUIO X4 dây câu bện 4 sợi 1737842273853408449 (35.997đ) -> 27/12 19:00 -- DONE sp110 scheduled 27/12 19:00
 - #14 Seaweir N5 Dây Leader 1737122429745924039 (39.900đ) -> 28/12 09:00
 - #15 Dây Trục Ngưu Ma Vương LAOMA 1732256223129995339 (78.010đ) -> 28/12 14:00
 - #16 Cước câu Aquasea SHARK 150m 1731634750576232691 (20.000đ) -> 28/12 19:00
