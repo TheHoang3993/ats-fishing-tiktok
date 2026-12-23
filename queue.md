@@ -52,3 +52,6 @@
 - 1730380864586943231 Combo 3 lo son tam phao, 52.000d, stock 15702 -> slot 29/12 14:00 (sp117)
 - 1732609103141635996 Combo chan cam phao silicon, 19.000d, stock 5929 -> slot 29/12 19:00 (sp118)
 - 1738103101963142733 Thien Nhan T03 (dark thin image, stock 30) -> low priority
+
+- DONE sp116 Guide phao tram co (1734225807086356446): final sha 6ddedaba641506e6, scheduled 29/12 09:00 (verified in ATS Studio list). Next: sp117 Combo son tam phao (1730380864586943231) -> 29/12 14:00; sp118 chan cam phao silicon (1732609103141635996) -> 29/12 19:00.
+- NOTE: Chrome viewport may shrink to 1568x554 frame; coordinates differ (radio 551,187; Tiep 1004,487; name dialog field 780,279 / Them 870,321; scroll 10 then Hien thi them 768,372; AI toggle 566,310; Len lich radio 546,146; date picker 538,163; time 625,163; Len lich btn 534,528).
