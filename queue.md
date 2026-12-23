@@ -41,3 +41,4 @@
 - #19 1730075003777288404 May cau MEGABARRA MACRO X, 783.600d (slot 29/12 14:00)
 - #20 1730143269288380725 May cau Lure TW Fising S1000/S3000, 483.798d (slot 29/12 19:00)
 - LAOMA (#15) link fails "Khong the them san pham" - retry later
+- sp114 Megabarra Macro X (1730075003777288404) video READY sha 43a94a71b892a936 (showcase 783.600d, page 978.408d -> omit price), slot 28/12 19:00
