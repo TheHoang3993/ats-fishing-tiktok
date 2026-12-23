@@ -46,3 +46,4 @@
 - LESSON: before producing a video, check picker row status = "Dang hoat dong" and stock > 0.
 - Active & ready: #20 TW Fising 1730143269288380725 (stock 1211) -> next slot 28/12 19:00
 - sp115 TW Fising reel (1730143269288380725) video READY sha 22c5a76cb8866a27, showcase 483.798d (page 559.776d -> omit price), slot 28/12 19:00
+- sp115 TW Fising SCHEDULED 28/12 19:00 (verified in list, linked 'May cau lure TW Fising', AI on). Next free slots: 29/12 09:00, 14:00, 19:00. Need active+stock candidates (check Guide phao 1734225807086356446, Thien Nhan T03 1738103101963142733 [bad dark image])
