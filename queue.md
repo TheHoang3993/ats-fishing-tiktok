@@ -13,4 +13,4 @@
 - #1 OBSEQUIO X4 (sp98) scheduled 23/12 19:00 (verified in Studio)
 - #2 Seaweir N5 leader (sp99) scheduled 24/12 09:00 (verified)
 - #3 TORO HORIZON (sp100) scheduled 24/12 14:00 (verified)
-- #4 Lăng xê 4 lưỡi: next, slot 24/12 19:00
+#4 sp101 Lăng xê 4 lưỡi scheduled 24/12 19:00 (verified). Next: #5 Combo rô phi MRT+NTN, slot 25/12 09:00
