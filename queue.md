@@ -26,6 +26,6 @@
 - #9 Mồi Tơ Nhện SK Fishing 1737003691520984110 (35.000đ) -> slot 26/12 14:00 -- DONE sp106 scheduled 26/12 14:00
 - #10 Mồi câu cá Nhất Rô Thành Phát 1731095361529546893 (40.000đ) -> 26/12 19:00 -- DONE sp107 scheduled 26/12 19:00
 - #11 Dây dẫn Seaguar nhãn vàng fluorocarbon 1736038467061515680 (140.984đ) -> 27/12 09:00 -- DONE sp108 scheduled 27/12 09:00
-- #12 Lưỡi mồi mềm thép trắng 1ly8 1731172421010557540 (90.000đ) -> 27/12 14:00
+- #12 Lưỡi mồi mềm thép trắng 1ly8 1731172421010557540 (90.000đ) -> 27/12 14:00 -- DONE sp109 scheduled 27/12 14:00
 - (skip) Mồi Câu Phi Việt PLUS 1736241038903969675 (5.000đ) - cheap/sample
 - More pages (2..103) available for "mồi"; also try "dây", "cần", "lưỡi", "phao", "máy câu".
