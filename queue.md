@@ -15,3 +15,7 @@
 - #3 TORO HORIZON (sp100) scheduled 24/12 14:00 (verified)
 #4 sp101 Lăng xê 4 lưỡi scheduled 24/12 19:00 (verified)
 #5 sp102 Combo rô phi scheduled 25/12 09:00 (verified). Next: #6, slot 25/12 14:00
+6 Combo Siêu Dụ Lão Đại V3 (trắm đen, chép) | 1736247882380117325 | 228.000đ
+7 Dây dù PE X8 Snakehead Viking | 1736239573454063492 | 179.000đ
+8 KCHI Dây PE X8 đen | 1736470746047481634 | 147.600đ
+(Showcase 333 trang trong picker; mục khác tìm bằng từ khóa trong picker. Kế tiếp #6 slot 25/12 14:00, #7 25/12 19:00, #8 26/12 09:00)
