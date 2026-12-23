@@ -42,3 +42,6 @@
 - #20 1730143269288380725 May cau Lure TW Fising S1000/S3000, 483.798d (slot 29/12 19:00)
 - LAOMA (#15) link fails "Khong the them san pham" - retry later
 - sp114 Megabarra Macro X (1730075003777288404) video READY sha 43a94a71b892a936 (showcase 783.600d, page 978.408d -> omit price), slot 28/12 19:00
+- sp114 Megabarra: showcase status "Khong kha dung", stock 0 -> CANNOT link/post. Video kept (sha 43a94a71b892a936), post only if restocked.
+- LESSON: before producing a video, check picker row status = "Dang hoat dong" and stock > 0.
+- Active & ready: #20 TW Fising 1730143269288380725 (stock 1211) -> next slot 28/12 19:00
