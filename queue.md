@@ -20,3 +20,4 @@
 8 KCHI Dây PE X8 đen | 1736470746047481634 | 147.600đ
 (Showcase 333 trang trong picker; mục khác tìm bằng từ khóa trong picker. Kế tiếp #6 slot 25/12 14:00, #7 25/12 19:00, #8 26/12 09:00)
 - #6 sp103 Combo Siêu Dụ Lão Đại V3 — scheduled 25/12 14:00 verified
+- #7 sp104 Snakehead Viking PE X8 — scheduled 25/12 19:00 verified
