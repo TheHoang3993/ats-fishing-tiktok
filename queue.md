@@ -32,5 +32,5 @@
 - #13 OBSEQUIO X4 dây câu bện 4 sợi 1737842273853408449 (35.997đ) -> 27/12 19:00 -- DONE sp110 scheduled 27/12 19:00
 - #14 Seaweir N5 Dây Leader 1737122429745924039 (39.900đ) -> 28/12 09:00 -- DONE sp111 scheduled 28/12 09:00
 - #15 Dây Trục Ngưu Ma Vương LAOMA 1732256223129995339 (78.010đ) -> 28/12 14:00 -- video sp112 READY (sha 459f2c309ef6be44) but TikTok "Không thể thêm sản phẩm" on link; retry later
-- #16 Cước câu Aquasea SHARK 150m 1731634750576232691 (20.000đ) -> 28/12 19:00
+- #16 Cước câu Aquasea SHARK 150m 1731634750576232691 (20.000đ) -> 28/12 19:00 -- DONE sp113 scheduled 28/12 14:00 (slot swapped; LAOMA sp112 pending, takes next free slot once linkable)
 - (found via picker keyword "dây"; Snakehead Viking & KCHI PE X8 already done earlier)
