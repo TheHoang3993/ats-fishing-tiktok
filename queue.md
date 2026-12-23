@@ -12,4 +12,5 @@
 ## Progress
 - #1 OBSEQUIO X4 (sp98) scheduled 23/12 19:00 (verified in Studio)
 - #2 Seaweir N5 leader (sp99) scheduled 24/12 09:00 (verified)
-- #3 TORO HORIZON: Flow clips queued 23/12 ~17:50; next slot 24/12 14:00
+- #3 TORO HORIZON (sp100) scheduled 24/12 14:00 (verified)
+- #4 Lăng xê 4 lưỡi: next, slot 24/12 19:00
