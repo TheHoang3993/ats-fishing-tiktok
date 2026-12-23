@@ -1,0 +1,6 @@
+# Hàng đợi sản phẩm (23/12) — mẫu đồ câu, 2 clip/SP, hẹn giờ 3 video/ngày (09:00,14:00,19:00)
+1 OBSEQUIO X4 dây câu 4 sợi | 1737842273853408449
+2 Seaweir N5 Leader | 1737122429745924039
+3 Cần TORO HORIZON 4H-5H | 1729845385764899495
+4 Lăng xê 4 lưỡi (mua 5 tặng hạt sốp) | 1729556373990967497
+5 Combo rô phi MRT+NTN | 1730854392307353866
