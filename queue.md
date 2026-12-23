@@ -4,3 +4,7 @@
 3 Cần TORO HORIZON 4H-5H | 1729845385764899495
 4 Lăng xê 4 lưỡi (mua 5 tặng hạt sốp) | 1729556373990967497
 5 Combo rô phi MRT+NTN | 1730854392307353866
+
+## Tiến độ (mẫu đồ câu; ảnh "Woman standing by lake with fish..." trong Flow)
+- SP98 OBSEQUIO X4 (1737842273853408449): đã hẹn 23/12 19:00 (giá giỏ 35.997đ). sp98/build.py.
+- Khung giờ kế: 24/12 09:00, 14:00, 19:00; 25/12 ...
