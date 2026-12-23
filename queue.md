@@ -8,3 +8,8 @@
 ## Tiến độ (mẫu đồ câu; ảnh "Woman standing by lake with fish..." trong Flow)
 - SP98 OBSEQUIO X4 (1737842273853408449): đã hẹn 23/12 19:00 (giá giỏ 35.997đ). sp98/build.py.
 - Khung giờ kế: 24/12 09:00, 14:00, 19:00; 25/12 ...
+
+## Progress
+- #1 OBSEQUIO X4 (sp98) scheduled 23/12 19:00 (verified in Studio)
+- #2 Seaweir N5 leader (sp99) scheduled 24/12 09:00 (verified)
+- #3 TORO HORIZON: Flow clips queued 23/12 ~17:50; next slot 24/12 14:00
