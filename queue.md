@@ -21,3 +21,4 @@
 (Showcase 333 trang trong picker; mục khác tìm bằng từ khóa trong picker. Kế tiếp #6 slot 25/12 14:00, #7 25/12 19:00, #8 26/12 09:00)
 - #6 sp103 Combo Siêu Dụ Lão Đại V3 — scheduled 25/12 14:00 verified
 - #7 sp104 Snakehead Viking PE X8 — scheduled 25/12 19:00 verified
+- #8 sp105 KCHI PE X8 den (showcase 127.600d) — scheduled 26/12 09:00 verified. Next slots: 26/12 14:00, 19:00, 27/12 09:00...
