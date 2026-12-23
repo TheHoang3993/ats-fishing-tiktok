@@ -34,3 +34,10 @@
 - #15 Dây Trục Ngưu Ma Vương LAOMA 1732256223129995339 (78.010đ) -> 28/12 14:00 -- video sp112 READY (sha 459f2c309ef6be44) but TikTok "Không thể thêm sản phẩm" on link; retry later
 - #16 Cước câu Aquasea SHARK 150m 1731634750576232691 (20.000đ) -> 28/12 19:00 -- DONE sp113 scheduled 28/12 14:00 (slot swapped; LAOMA sp112 pending, takes next free slot once linkable)
 - (found via picker keyword "dây"; Snakehead Viking & KCHI PE X8 already done earlier)
+
+## Discovered 23/12 (showcase)
+- #17 1738103101963142733 Phao cau ca Thien Nhan T03 tam det 1.5mm, 140.000d (slot 28/12 19:00)
+- #18 1734225807086356446 Guide phao san Tram Co do nhay cao, 148.750d (slot 29/12 09:00)
+- #19 1730075003777288404 May cau MEGABARRA MACRO X, 783.600d (slot 29/12 14:00)
+- #20 1730143269288380725 May cau Lure TW Fising S1000/S3000, 483.798d (slot 29/12 19:00)
+- LAOMA (#15) link fails "Khong the them san pham" - retry later
