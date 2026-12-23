@@ -47,3 +47,8 @@
 - Active & ready: #20 TW Fising 1730143269288380725 (stock 1211) -> next slot 28/12 19:00
 - sp115 TW Fising reel (1730143269288380725) video READY sha 22c5a76cb8866a27, showcase 483.798d (page 559.776d -> omit price), slot 28/12 19:00
 - sp115 TW Fising SCHEDULED 28/12 19:00 (verified in list, linked 'May cau lure TW Fising', AI on). Next free slots: 29/12 09:00, 14:00, 19:00. Need active+stock candidates (check Guide phao 1734225807086356446, Thien Nhan T03 1738103101963142733 [bad dark image])
+## Verified ACTIVE + stock (23/12 picker "phao")
+- 1734225807086356446 Guide phao san Tram Co, 148.750d, stock 3002 -> slot 29/12 09:00 (sp116)
+- 1730380864586943231 Combo 3 lo son tam phao, 52.000d, stock 15702 -> slot 29/12 14:00 (sp117)
+- 1732609103141635996 Combo chan cam phao silicon, 19.000d, stock 5929 -> slot 29/12 19:00 (sp118)
+- 1738103101963142733 Thien Nhan T03 (dark thin image, stock 30) -> low priority
